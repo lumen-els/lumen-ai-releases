@@ -5,7 +5,7 @@ releases.
 
 ## Install
 
-Download from the [latest release](https://github.com/Elsen823/lumen-ai-releases/releases/latest).
+Download from the [latest release](https://github.com/lumen-els/lumen-ai-releases/releases/latest).
 Each file comes with its SHA-256.
 
 - **Android** 7 or later, arm64: install the `.apk`. Newer versions install over it and keep your

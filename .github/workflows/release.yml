@@ -24,7 +24,7 @@ permissions:
   contents: read
 
 env:
-  SOURCE_REPO: Elsen823/lumen-ai
+  SOURCE_REPO: lumen-els/lumen-ai
 
 # One release at a time, in the order they arrive; none is cancelled or dropped.
 concurrency:
